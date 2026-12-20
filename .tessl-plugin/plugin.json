@@ -1,0 +1,7 @@
+{
+  "name": "aeo-inspector/aeo-inspector-service-promises",
+  "version": "1.0.0",
+  "description": "Audit booking promises, local service hours, fees and service areas against supplied business policies. Draft corrections anchored in quoted evidence.",
+  "private": false,
+  "skills": ["."]
+}
